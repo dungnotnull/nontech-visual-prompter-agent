@@ -1,0 +1,63 @@
+{
+  "photography": [
+    { "term": "commercial photography", "use_domains": ["product_photography", "food_photography"] },
+    { "term": "editorial photography", "use_domains": ["fashion", "portrait_avatar"] },
+    { "term": "lifestyle photography", "use_domains": ["portrait_avatar", "social_media_banner"] },
+    { "term": "documentary photography", "use_domains": ["landscape", "concept_art"] },
+    { "term": "fashion editorial", "use_domains": ["fashion"] },
+    { "term": "portrait photography", "use_domains": ["portrait_avatar"] },
+    { "term": "architectural photography", "use_domains": ["architecture"] },
+    { "term": "food styling photography", "use_domains": ["food_photography"] },
+    { "term": "e-commerce product photography", "use_domains": ["product_photography"] },
+    { "term": "landscape photography", "use_domains": ["landscape"] },
+    { "term": "street photography", "use_domains": ["landscape", "concept_art"] },
+    { "term": "fine art photography", "use_domains": ["concept_art"] }
+  ],
+  "illustration": [
+    { "term": "anime art style", "use_domains": ["illustration"] },
+    { "term": "manga illustration", "use_domains": ["illustration"] },
+    { "term": "cel shading art", "use_domains": ["illustration"] },
+    { "term": "watercolor painting style", "use_domains": ["illustration"] },
+    { "term": "oil painting style", "use_domains": ["illustration", "concept_art"] },
+    { "term": "digital painting", "use_domains": ["illustration", "concept_art"] },
+    { "term": "vector flat illustration", "use_domains": ["illustration", "social_media_banner"] },
+    { "term": "hand-drawn sketch style", "use_domains": ["illustration"] },
+    { "term": "comic book art style", "use_domains": ["illustration"] },
+    { "term": "children's book illustration", "use_domains": ["illustration"] },
+    { "term": "pixel art", "use_domains": ["illustration"] },
+    { "term": "3D render style", "use_domains": ["product_photography", "concept_art"] },
+    { "term": "minimalist vector art", "use_domains": ["illustration", "social_media_banner"] },
+    { "term": "line art", "use_domains": ["illustration"] }
+  ],
+  "graphic_design": [
+    { "term": "bold social media graphic", "use_domains": ["social_media_banner"] },
+    { "term": "YouTube thumbnail design", "use_domains": ["youtube_thumbnail"] },
+    { "term": "banner ad design", "use_domains": ["marketing_poster"] },
+    { "term": "poster design", "use_domains": ["marketing_poster"] },
+    { "term": "typography-focused design", "use_domains": ["social_media_banner"] },
+    { "term": "brand identity design", "use_domains": ["marketing_poster"] }
+  ],
+  "art_movements": [
+    { "term": "surrealism", "use_domains": ["concept_art", "illustration"] },
+    { "term": "impressionism", "use_domains": ["landscape", "concept_art"] },
+    { "term": "pop art style", "use_domains": ["illustration", "marketing_poster"] },
+    { "term": "art deco", "use_domains": ["architecture", "marketing_poster"] },
+    { "term": "minimalism", "use_domains": ["illustration", "architecture"] },
+    { "term": "bauhaus", "use_domains": ["architecture", "marketing_poster"] },
+    { "term": "cyberpunk aesthetic", "use_domains": ["concept_art", "fashion"] },
+    { "term": "vaporwave", "use_domains": ["illustration", "social_media_banner"] },
+    { "term": "steampunk", "use_domains": ["concept_art"] }
+  ],
+  "artist_references": [
+    { "term": "Makoto Shinkai style", "use_domains": ["illustration", "landscape"], "note": "anime background art, beautiful sky" },
+    { "term": "Greg Rutkowski style", "use_domains": ["concept_art", "illustration"], "note": "fantasy digital painting" },
+    { "term": "Artgerm quality", "use_domains": ["illustration"], "note": "detailed anime/character art" },
+    { "term": "Wes Anderson aesthetic", "use_domains": ["architecture", "concept_art"], "note": "symmetrical, pastel colors" },
+    { "term": "Ilya Kuvshinov style", "use_domains": ["illustration", "portrait_avatar"], "note": "detailed character portraits" }
+  ],
+  "vietnamese_specific": [
+    { "term": "Vietnamese Dong Ho folk painting style", "use_domains": ["illustration"], "note": "traditional woodcut painting aesthetic" },
+    { "term": "Vietnamese silk painting style", "use_domains": ["illustration"], "note": "traditional lụa painting" },
+    { "term": "Vietnamese contemporary art", "use_domains": ["illustration", "concept_art"], "note": "modern Vietnamese fine art" }
+  ]
+}

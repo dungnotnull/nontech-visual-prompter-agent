@@ -1,0 +1,15 @@
+{
+  "traditional": [
+    { "term": "Dong Ho folk painting", "type": "art", "use_case": "traditional Vietnamese woodcut style" },
+    { "term": "lacquerware (sơn mài)", "type": "craft", "use_case": "premium Vietnamese decorative art" },
+    { "term": "lotus motif", "type": "symbol", "use_case": "national flower, purity, enlightenment" },
+    { "term": "bronze drum (trống đồng)", "type": "artifact", "use_case": "ancient Vietnamese civilization" },
+    { "term": "dragon (rồng)", "type": "symbol", "use_case": "power, royalty, Vietnamese dragon style" },
+    { "term": "phoenix (phượng hoàng)", "type": "symbol", "use_case": "nobility, feminine grace" },
+    { "term": "bamboo (tre)", "type": "nature", "use_case": "resilience, Vietnamese countryside" },
+    { "term": "rice paddy (ruộng lúa)", "type": "nature", "use_case": "rural Vietnam, agriculture" },
+    { "term": "conical hat (nón lá)", "type": "fashion", "use_case": "traditional Vietnamese identity" },
+    { "term": "áo dài", "type": "fashion", "use_case": "traditional Vietnamese dress" },
+    { "term": "silk painting (tranh lụa)", "type": "art", "use_case": "delicate Vietnamese fine art" }
+  ]
+}

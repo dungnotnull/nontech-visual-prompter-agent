@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.production
+out/
+dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*.log
+.commandcode/

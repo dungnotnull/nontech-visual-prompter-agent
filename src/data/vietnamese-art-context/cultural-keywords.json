@@ -1,0 +1,159 @@
+{
+  "tết": {
+    "visual_elements": [
+      "red lanterns",
+      "plum blossoms (hoa mai)",
+      "peach blossoms (hoa đào)",
+      "lucky coins",
+      "dragon decorations",
+      "traditional Vietnamese house",
+      "red lucky envelopes (phong bao đỏ)",
+      "bánh chưng sticky rice cake",
+      "incense altar",
+      "lion dance"
+    ],
+    "color_palette": "red and gold, auspicious colors",
+    "atmosphere": "festive Vietnamese Lunar New Year atmosphere"
+  },
+  "trung thu": {
+    "visual_elements": [
+      "colorful paper lanterns",
+      "mooncakes",
+      "lion dance",
+      "full moon",
+      "children with lanterns",
+      "mid-autumn festival"
+    ],
+    "color_palette": "warm orange and yellow, lantern glow",
+    "atmosphere": "mid-autumn festival atmosphere, children with lanterns"
+  },
+  "áo dài": {
+    "visual_elements": [
+      "traditional Vietnamese áo dài dress",
+      "flowing silk fabric",
+      "mandarin collar",
+      "Vietnamese traditional aesthetics"
+    ],
+    "color_palette": "elegant silk colors",
+    "atmosphere": "traditional Vietnamese grace",
+    "style_addition": "traditional Vietnamese fashion photography"
+  },
+  "nón lá": {
+    "visual_elements": [
+      "Vietnamese conical hat (nón lá)",
+      "traditional Vietnamese",
+      "woven palm leaf texture"
+    ],
+    "color_palette": "natural beige and cream",
+    "atmosphere": "traditional Vietnamese countryside"
+  },
+  "phở": {
+    "visual_elements": [
+      "steaming pho bowl",
+      "rice noodles",
+      "beef slices",
+      "fresh herbs",
+      "Vietnamese restaurant setting",
+      "bean sprouts",
+      "lime wedge",
+      "chili"
+    ],
+    "color_palette": "warm broth tones, fresh green herbs",
+    "atmosphere": "authentic Vietnamese food atmosphere",
+    "style_addition": "authentic Vietnamese food photography",
+    "lighting": "warm steam rising, soft natural light"
+  },
+  "bánh mì": {
+    "visual_elements": [
+      "Vietnamese baguette sandwich",
+      "colorful fillings",
+      "street food setting",
+      "rustic Vietnamese bakery",
+      "char siu pork",
+      "daikon pickle",
+      "cilantro",
+      "chili"
+    ],
+    "color_palette": "warm bread tones, vibrant filling colors",
+    "atmosphere": "Vietnamese street food culture"
+  },
+  "cà phê": {
+    "visual_elements": [
+      "Vietnamese coffee (cà phê sữa đá)",
+      "ca phe phin filter",
+      "condensation on glass",
+      "Vietnamese cafe setting",
+      "sweet condensed milk",
+      "ice cubes"
+    ],
+    "color_palette": "warm amber and cream coffee tones",
+    "atmosphere": "Vietnamese cafe culture",
+    "style_addition": "Vietnamese coffee culture photography",
+    "lighting": "morning light in Vietnamese cafe"
+  },
+  "hội an": {
+    "visual_elements": [
+      "yellow-painted ancient town buildings",
+      "colorful silk lanterns",
+      "Thu Bon river",
+      "Japanese covered bridge",
+      "ancient town atmosphere"
+    ],
+    "color_palette": "warm yellow architecture, colorful lanterns",
+    "atmosphere": "magical ancient town atmosphere, UNESCO heritage site"
+  },
+  "hạ long": {
+    "visual_elements": [
+      "limestone karst peaks rising from emerald water",
+      "traditional wooden junk boat",
+      "misty morning atmosphere"
+    ],
+    "color_palette": "emerald green water, grey limestone, blue sky",
+    "atmosphere": "UNESCO World Heritage Site, dramatic limestone landscape"
+  },
+  "sài gòn": {
+    "visual_elements": [
+      "modern skyscrapers",
+      "French colonial buildings",
+      "busy street with motorbikes",
+      "Bitexco Tower",
+      "street vendors"
+    ],
+    "color_palette": "vibrant urban, neon lights at night",
+    "atmosphere": "dynamic modern Vietnamese city"
+  },
+  "hà nội": {
+    "visual_elements": [
+      "French colonial buildings",
+      "Old Quarter narrow townhouses",
+      "Hoan Kiem Lake",
+      "Turtle Tower",
+      "yellow painted walls",
+      "green shutters"
+    ],
+    "color_palette": "aged yellow walls, brick red, lake green",
+    "atmosphere": "nostalgic historic capital city"
+  },
+  "đà lạt": {
+    "visual_elements": [
+      "French colonial villas",
+      "flower gardens",
+      "purple hydrangeas",
+      "pine trees",
+      "misty mountain atmosphere"
+    ],
+    "color_palette": "misty greens, purple flowers, red roses",
+    "atmosphere": "romantic misty highland city"
+  },
+  "mekong": {
+    "visual_elements": [
+      "river boats",
+      "floating markets",
+      "water coconut palms",
+      "tropical green vegetation",
+      "wooden sampans"
+    ],
+    "color_palette": "green tropical, brown river water, vibrant fruit colors",
+    "atmosphere": "authentic rural Mekong Delta"
+  }
+}

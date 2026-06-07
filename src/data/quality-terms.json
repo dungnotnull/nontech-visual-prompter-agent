@@ -1,0 +1,124 @@
+{
+  "photorealistic": [
+    "photorealistic",
+    "8K resolution",
+    "RAW photo",
+    "shot on Sony A7R IV",
+    "professional DSLR",
+    "hyperrealistic",
+    "sharp focus",
+    "high detail",
+    "Hasselblad quality",
+    "super-resolution",
+    "focus stacking",
+    "ultra-high definition",
+    "lifelike detail"
+  ],
+  "by_domain": {
+    "product_photography": [
+      "8K resolution",
+      "shot on Hasselblad",
+      "focus stacking",
+      "professional product stylist",
+      "e-commerce photography",
+      "product in sharp focus",
+      "crisp product edges",
+      "commercial product quality",
+      "retail-ready image"
+    ],
+    "food_photography": [
+      "8K",
+      "macro photography",
+      "Sony A7R IV",
+      "food stylist",
+      "shallow depth of field",
+      "bokeh background",
+      "restaurant-quality",
+      "magazine food photography",
+      "steam rising detail",
+      "condensation visible"
+    ],
+    "social_media_banner": [
+      "4K",
+      "sharp crisp edges",
+      "professional graphic design",
+      "social media optimized",
+      "brand-ready",
+      "clean graphics",
+      "print-quality"
+    ],
+    "youtube_thumbnail": [
+      "16:9 aspect ratio",
+      "thumbnail optimized",
+      "high CTR design",
+      "bold typography space",
+      "1280x720 resolution"
+    ],
+    "portrait_avatar": [
+      "85mm lens portrait",
+      "shallow depth of field",
+      "skin retouched",
+      "professional photographer",
+      "studio quality",
+      "catchlights in eyes",
+      "flattering skin tones"
+    ],
+    "illustration": [
+      "detailed illustration",
+      "trending on ArtStation",
+      "concept art",
+      "digital painting",
+      "professional illustration",
+      "clean linework",
+      "artistic excellence"
+    ],
+    "marketing_poster": [
+      "commercial art",
+      "brand photography",
+      "advertising quality",
+      "professional design",
+      "clean crisp graphics",
+      "campaign-ready"
+    ],
+    "landscape": [
+      "8K resolution",
+      "professional landscape photography",
+      "sharp foreground to background",
+      "atmospheric depth",
+      "national geographic quality"
+    ],
+    "fashion": [
+      "Vogue editorial quality",
+      "high fashion photography",
+      "luxury brand campaign",
+      "magazine quality"
+    ],
+    "architecture": [
+      "architectural photography",
+      "sharp building details",
+      "professional real estate photography",
+      "perspective corrected"
+    ],
+    "concept_art": [
+      "concept art",
+      "trending on ArtStation",
+      "professional digital painting",
+      "atmospheric concept"
+    ]
+  },
+  "social_media_specific": [
+    "social media optimized",
+    "high CTR design",
+    "visually striking",
+    "scroll-stopping",
+    "engagement-worthy",
+    "mobile-friendly visual"
+  ],
+  "commercial_specific": [
+    "commercial art",
+    "brand photography",
+    "advertising quality",
+    "professional design",
+    "clean crisp graphics"
+  ]
+}

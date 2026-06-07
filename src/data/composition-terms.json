@@ -1,0 +1,46 @@
+{
+  "framing": [
+    { "term": "rule of thirds composition", "use_case": "general dynamic framing, most commonly used" },
+    { "term": "centered framing", "use_case": "product photography, formal portrait" },
+    { "term": "Dutch angle", "use_case": "dynamic energy, tension, modern fashion" },
+    { "term": "golden ratio composition", "use_case": "classical, harmonious aesthetics" },
+    { "term": "symmetrical composition", "use_case": "architecture, formal, Wes Anderson style" },
+    { "term": "asymmetrical composition", "use_case": "modern, editorial" }
+  ],
+  "shot_type": [
+    { "term": "close-up", "use_case": "product detail, emotion, intimacy" },
+    { "term": "extreme close-up", "use_case": "macro product, eye detail" },
+    { "term": "medium shot", "use_case": "portrait, waist up" },
+    { "term": "wide shot", "use_case": "environment context, establishing" },
+    { "term": "establishing shot", "use_case": "scene setting, landscape" },
+    { "term": "full body shot", "use_case": "fashion, full portrait" },
+    { "term": "top-down flat lay", "use_case": "food, products on surface" },
+    { "term": "bird's eye view", "use_case": "landscape, city overview" },
+    { "term": "low angle hero shot", "use_case": "power, prestige, dramatic" },
+    { "term": "over-the-shoulder shot", "use_case": "storytelling, process, tutorial" }
+  ],
+  "depth": [
+    { "term": "shallow depth of field", "use_case": "portrait, product isolation" },
+    { "term": "deep depth of field", "use_case": "landscape, architecture" },
+    { "term": "bokeh background", "use_case": "portrait, lifestyle" },
+    { "term": "foreground bokeh elements", "use_case": "framing, depth sensation" },
+    { "term": "tilt-shift effect", "use_case": "miniature look, creative" },
+    { "term": "multiple depth layers", "use_case": "cinematic, rich composition" },
+    { "term": "foreground midground background", "use_case": "environmental storytelling" }
+  ],
+  "camera_position": [
+    { "term": "eye-level shot", "use_case": "natural, relatable" },
+    { "term": "high angle", "use_case": "vulnerability, overview" },
+    { "term": "low angle", "use_case": "power, impressive" },
+    { "term": "45-degree angle", "use_case": "product photography standard" },
+    { "term": "profile shot", "use_case": "silhouette, fashion detail" },
+    { "term": "three-quarter angle", "use_case": "portrait, most flattering" }
+  ],
+  "special": [
+    { "term": "subject isolation", "use_case": "clean product, e-commerce" },
+    { "term": "negative space for text", "use_case": "banner, social media" },
+    { "term": "leading lines", "use_case": "architecture, landscape" },
+    { "term": "framing within frame", "use_case": "creative, cinematic" },
+    { "term": "dynamic diagonal composition", "use_case": "action, energy" }
+  ]
+}

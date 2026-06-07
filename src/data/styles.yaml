@@ -1,0 +1,157 @@
+styles:
+  - id: shopee_product
+    name: "📦 Ảnh sản phẩm Shopee"
+    name_en: "E-commerce Product"
+    description: "Ảnh sản phẩm trắng sạch, chuyên nghiệp"
+    preview_image: "/previews/shopee_product.jpg"
+    style: "commercial product photography, e-commerce style"
+    lighting: "soft box lighting, even illumination, no shadows"
+    background: "clean white seamless background"
+    color_grading: "neutral whites, accurate product colors"
+    quality:
+      - "8K"
+      - "sharp product focus"
+      - "studio photography"
+    aspect_ratio: "1:1"
+    negative: "shadows, reflections, cluttered background, dirty, scratched"
+    use_cases:
+      - "shopee"
+      - "lazada"
+      - "product listing"
+
+  - id: tiktok_thumbnail
+    name: "🎬 Thumbnail TikTok/Reels"
+    name_en: "TikTok Thumbnail"
+    description: "Hình dọc 9:16 nổi bật, bắt mắt"
+    preview_image: "/previews/tiktok_thumbnail.jpg"
+    style: "bold social media graphic, high contrast"
+    lighting: "dramatic lighting, vibrant colors"
+    background: "bold graphic background or environmental context"
+    color_grading: "high saturation, punchy colors, bold contrast"
+    quality:
+      - "4K"
+      - "social media optimized"
+      - "eye-catching"
+    aspect_ratio: "9:16"
+    negative: "boring, low contrast, subtle"
+    use_cases:
+      - "tiktok"
+      - "reels"
+
+  - id: youtube_thumbnail
+    name: "▶️ Thumbnail YouTube"
+    name_en: "YouTube Thumbnail"
+    description: "Hình ngang 16:9 nổi bật, tỷ lệ click cao"
+    preview_image: "/previews/youtube_thumbnail.jpg"
+    style: "YouTube thumbnail design, bold graphic"
+    lighting: "dramatic, high contrast with subject"
+    background: "high contrast background"
+    color_grading: "vibrant, high contrast, warm tones"
+    quality:
+      - "1280x720"
+      - "16:9"
+      - "high CTR design"
+    aspect_ratio: "16:9"
+    negative: "dull, low contrast, too many elements"
+    special_instructions: "Leave right third clear for title text overlay"
+    use_cases:
+      - "youtube"
+      - "video thumbnail"
+
+  - id: anime_illustration
+    name: "🎨 Anime / Manga"
+    name_en: "Anime / Manga Illustration"
+    description: "Tranh minh họa kiểu anime Nhật Bản"
+    preview_image: "/previews/anime_illustration.jpg"
+    style: "anime art style, manga illustration, cel shading"
+    lighting: "anime-style dramatic lighting, characteristic highlights"
+    background: "anime background art"
+    color_grading: "vibrant saturated anime colors, clean flat tones"
+    quality:
+      - "detailed anime illustration"
+      - "clean linework"
+      - "professional anime key visual"
+    aspect_ratio: "2:3"
+    artist_references: "Makoto Shinkai backgrounds, Ilya Kuvshinov character style"
+    negative: "realistic, photographic, 3D render"
+    use_cases:
+      - "illustration"
+      - "anime style"
+
+  - id: natural_photo
+    name: "📸 Ảnh chụp tự nhiên"
+    name_en: "Natural Photo"
+    description: "Ảnh chụp kiểu lifestyle, tự nhiên, chân thực"
+    preview_image: "/previews/natural_photo.jpg"
+    style: "lifestyle photography, authentic documentary"
+    lighting: "natural light, golden hour, soft overcast daylight"
+    background: "natural environment"
+    color_grading: "film-inspired color grading, warm natural tones, slight fade"
+    quality:
+      - "DSLR quality"
+      - "35mm film grain"
+      - "authentic feel"
+    aspect_ratio: "3:2"
+    negative: "over-edited, HDR, overly posed, studio lighting"
+    use_cases:
+      - "lifestyle"
+      - "documentary"
+
+  - id: luxury_brand
+    name: "✨ Phong cách cao cấp"
+    name_en: "Luxury Brand"
+    description: "Ảnh phong cách sang trọng, đẳng cấp thương hiệu cao cấp"
+    preview_image: "/previews/luxury_brand.jpg"
+    style: "luxury brand editorial photography, high fashion"
+    lighting: "dramatic moody lighting, controlled studio light"
+    background: "dark elegant backdrop"
+    color_grading: "dark and moody, deep shadows, gold accents, desaturated with gold pop"
+    quality:
+      - "ultra-high-end fashion magazine"
+      - "Vogue editorial"
+      - "luxury brand campaign"
+    aspect_ratio: "2:3"
+    negative: "casual, cheap-looking, bright cheerful colors"
+    use_cases:
+      - "luxury"
+      - "premium brand"
+
+  - id: vietnam_aesthetic
+    name: "🇻🇳 Phong cách Việt Nam"
+    name_en: "Vietnamese Aesthetic"
+    description: "Phong cách truyền thống và hiện đại Việt Nam"
+    preview_image: "/previews/vietnam_aesthetic.jpg"
+    style: "Vietnamese traditional aesthetic, contemporary Vietnam style"
+    lighting: "warm golden light, soft natural Vietnamese sunlight"
+    background: "traditional Vietnamese architectural setting"
+    color_grading: "warm gold and red tones, rich earthy Vietnamese palette"
+    cultural_additions: "Vietnamese traditional motifs, lotus patterns, lacquerware aesthetics"
+    quality:
+      - "cultural authenticity"
+      - "artisan craft quality"
+    aspect_ratio: "3:2"
+    negative: "generic Asian, culturally inaccurate, stereotypical"
+    special_instructions: "Integrate Vietnamese cultural elements naturally"
+    use_cases:
+      - "vietnamese culture"
+      - "traditional themes"
+
+  - id: food_photography
+    name: "🍜 Ảnh đồ ăn"
+    name_en: "Food Photography"
+    description: "Ảnh đồ ăn chuyên nghiệp, kích thích vị giác"
+    preview_image: "/previews/food_photography.jpg"
+    style: "commercial food photography, editorial food styling"
+    lighting: "soft window light, golden hour warmth, diffused overhead"
+    background: "rustic wood, marble surface, dark moody table"
+    color_grading: "warm appetizing tones, rich saturated food colors"
+    quality:
+      - "macro photography"
+      - "food stylist"
+      - "restaurant-quality"
+      - "condensation visible"
+    aspect_ratio: "1:1"
+    negative: "unappetizing, cold colors, overlit, greasy-looking"
+    use_cases:
+      - "food"
+      - "restaurant"

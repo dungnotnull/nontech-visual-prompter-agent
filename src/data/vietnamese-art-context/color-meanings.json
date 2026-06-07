@@ -1,0 +1,42 @@
+{
+  "red": {
+    "meaning": "Luck, prosperity, celebration",
+    "best_for": ["Tết products", "banking", "premium brands"],
+    "hex_examples": ["#C81D11", "#D42B1E", "#B71C1C"]
+  },
+  "gold": {
+    "meaning": "Wealth, success, premium",
+    "best_for": ["Luxury products", "jewelry", "banking"],
+    "hex_examples": ["#DAA520", "#FFD700", "#C9A94E"]
+  },
+  "green": {
+    "meaning": "Nature, health, freshness",
+    "best_for": ["Food", "healthcare", "organic products"],
+    "hex_examples": ["#2E8B57", "#4CAF50", "#3A7D44"]
+  },
+  "blue": {
+    "meaning": "Trust, technology, calm",
+    "best_for": ["Tech companies", "banking", "healthcare"],
+    "hex_examples": ["#1565C0", "#2196F3", "#1976D2"]
+  },
+  "orange": {
+    "meaning": "Energy, warmth, affordable",
+    "best_for": ["Food delivery", "casual dining"],
+    "hex_examples": ["#E65100", "#FF9800", "#F57C00"]
+  },
+  "white": {
+    "meaning": "Purity, clean, modern",
+    "best_for": ["Healthcare", "minimalist brands"],
+    "hex_examples": ["#FFFFFF", "#FAFAFA", "#F5F5F5"]
+  },
+  "black": {
+    "meaning": "Premium, modern, luxury",
+    "best_for": ["High-end fashion", "tech"],
+    "hex_examples": ["#000000", "#1A1A1A", "#121212"]
+  },
+  "purple": {
+    "meaning": "Royalty, creativity (also mourning in Vietnamese context — avoid for food/celebration)",
+    "best_for": ["Beauty", "fashion", "art"],
+    "hex_examples": ["#7B1FA2", "#9C27B0", "#6A1B9A"]
+  }
+}

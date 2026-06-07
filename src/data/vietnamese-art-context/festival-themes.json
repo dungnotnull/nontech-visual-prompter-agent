@@ -1,0 +1,44 @@
+{
+  "festival": {
+    "tết": {
+      "months": [1, 2],
+      "theme": "Lunar New Year celebration",
+      "color_palette": "red and gold, auspicious",
+      "decorative_elements": ["plum blossoms", "peach blossoms", "dragon", "lanterns", "lucky envelopes"]
+    },
+    "trung_thu": {
+      "months": [9, 10],
+      "theme": "Mid-Autumn Festival",
+      "color_palette": "warm orange and yellow, lantern glow",
+      "decorative_elements": ["paper lanterns", "mooncakes", "full moon", "lion dance"]
+    },
+    "giỗ_tổ": {
+      "months": [3, 4],
+      "theme": "Hung Kings Commemoration",
+      "color_palette": "earth tones, bronze drum motifs",
+      "decorative_elements": ["bronze drums", "ancient Vietnamese motifs"]
+    }
+  },
+  "seasonal": {
+    "spring": {
+      "months": [2, 3, 4],
+      "theme": "Fresh growth, new beginnings",
+      "color_palette": "fresh green, pastel flowers"
+    },
+    "summer": {
+      "months": [5, 6, 7],
+      "theme": "Vibrant tropical energy",
+      "color_palette": "bright saturated colors, tropical greens"
+    },
+    "autumn": {
+      "months": [8, 9, 10],
+      "theme": "Hanoi autumn, golden leaves",
+      "color_palette": "warm amber, golden yellow, soft brown"
+    },
+    "winter": {
+      "months": [11, 12, 1],
+      "theme": "Cool season, Tet preparation",
+      "color_palette": "cool blues, warm inside lighting contrast"
+    }
+  }
+}

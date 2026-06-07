@@ -1,0 +1,70 @@
+{
+  "warm_inviting": [
+    "golden hour sunlight",
+    "warm candlelight glow",
+    "amber backlighting",
+    "soft window light at dusk",
+    "cozy studio lighting",
+    "morning sunlight streaming through window",
+    "warm incandescent glow",
+    "autumn afternoon light",
+    "sunset rim lighting"
+  ],
+  "professional_clean": [
+    "soft box lighting",
+    "ring light",
+    "Rembrandt lighting",
+    "studio strobe",
+    "even illumination",
+    "clamshell lighting",
+    "butterfly lighting",
+    "diffused lightbox",
+    "360-degree product lighting",
+    "beauty dish softbox",
+    "three-point studio lighting",
+    "high-key lighting"
+  ],
+  "dramatic_cinematic": [
+    "chiaroscuro lighting",
+    "single point source",
+    "silhouette lighting",
+    "film noir lighting",
+    "volumetric fog light",
+    "low-key dramatic lighting",
+    "harsh directional light",
+    "neon side lighting",
+    "practical light source in frame",
+    "god rays through window"
+  ],
+  "natural_outdoor": [
+    "soft overcast daylight",
+    "golden hour natural light",
+    "blue hour",
+    "dappled forest light",
+    "open shade",
+    "bright midday sun with fill flash",
+    "golden hour backlight",
+    "misty morning light",
+    "twilight ambient"
+  ],
+  "product_showcase": [
+    "diffused lightbox",
+    "360-degree product lighting",
+    "no-shadow lighting",
+    "gradient background lighting",
+    "beauty dish softbox",
+    "product spotlight",
+    "rim light with key light",
+    "reflective white bounce cards"
+  ],
+  "moody_atmospheric": [
+    "fog machine atmosphere",
+    "smoke-filled room with light shafts",
+    "rainy window light",
+    "overcast moody sky",
+    "neon reflections on wet pavement",
+    "lantern light at night",
+    "fireplace warm glow",
+    "moonlight through clouds"
+  ]
+}
